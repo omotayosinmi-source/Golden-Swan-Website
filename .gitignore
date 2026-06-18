@@ -1,0 +1,9 @@
+node_modules/
+
+# Development screenshots and helper scripts
+ss*.png
+ss*.mjs
+screenshot_*.png
+dims.mjs
+serve.mjs
+base-template.md

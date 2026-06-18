@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 78 264 166" fill="none" role="img" aria-label="Golden Swan">
+  <defs>
+    <linearGradient id="ge-m" x1="30" y1="155" x2="290" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#8A6018"/>
+      <stop offset="20%"  stop-color="#C9A55A"/>
+      <stop offset="40%"  stop-color="#E4C87B"/>
+      <stop offset="60%"  stop-color="#C9A55A"/>
+      <stop offset="80%"  stop-color="#D4AD5E"/>
+      <stop offset="100%" stop-color="#8A6018"/>
+    </linearGradient>
+    <linearGradient id="ge-b" x1="160" y1="80" x2="160" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#E4C87B"/>
+      <stop offset="45%"  stop-color="#C9A55A"/>
+      <stop offset="100%" stop-color="#8A6018"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left wing sections -->
+  <path d="M 124 153 C 106 143 86 128 68 114 C 74 125 95 140 124 163 Z"     fill="url(#ge-m)"/>
+  <path d="M 120 165 C 96 159 66 155 36 158 C 44 168 76 170 122 174 Z"      fill="url(#ge-m)"/>
+  <path d="M 124 177 C 98 183 72 192 50 202 C 62 195 90 188 126 184 Z"      fill="url(#ge-m)"/>
+
+  <!-- Right wing sections -->
+  <path d="M 196 153 C 214 143 234 128 252 114 C 246 125 225 140 196 163 Z" fill="url(#ge-m)"/>
+  <path d="M 200 165 C 224 159 254 155 284 158 C 276 168 244 170 198 174 Z" fill="url(#ge-m)"/>
+  <path d="M 196 177 C 222 183 248 192 270 202 C 258 195 230 188 194 184 Z" fill="url(#ge-m)"/>
+
+  <!-- Tail feathers -->
+  <path d="M 153 189 C 148 203 147 216 149 224 C 154 212 156 199 157 191 Z" fill="url(#ge-b)"/>
+  <path d="M 160 191 C 160 205 160 218 160 226 C 161 218 161 205 161 191 Z" fill="url(#ge-b)"/>
+  <path d="M 167 189 C 172 203 173 216 171 224 C 166 212 164 199 163 191 Z" fill="url(#ge-b)"/>
+
+  <!-- Central body -->
+  <ellipse cx="160" cy="167" rx="36" ry="25" fill="url(#ge-b)"/>
+
+  <!-- Neck -->
+  <path d="M 162 143 C 162 126 168 110 177 95"
+        stroke="url(#ge-b)" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Head -->
+  <ellipse cx="179" cy="91" rx="12" ry="9" fill="url(#ge-b)"/>
+
+  <!-- Beak -->
+  <path d="M 189 89 L 206 86 L 189 97 Z" fill="url(#ge-m)"/>
+
+  <!-- Eye -->
+  <circle cx="178" cy="88" r="2.2" fill="#1A1410"/>
+</svg>
